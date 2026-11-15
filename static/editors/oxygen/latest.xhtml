@@ -16,6 +16,31 @@
 		<div>
 			<h2 style="margin-top: 8mm">Changelog (not inclusive)</h2>
 			<div>
+				<h3>v4.2.1</h3>
+				<ul>
+					<li>xspec.bat and xspec.sh scripts support running tests for XQuery using BaseX.
+						You must install BaseX, set the BASEX_JAR environment variable to the
+						location of BaseX.jar, and choose BaseX either by including "-processor
+						basex" in your command or assigning the value basex to an environment
+						variable named XQUERY_PROCESSOR. Optionally, you can specify BaseX
+						command-line options or system properties using the environment variables
+						BASEX_CUSTOM_OPTIONS or BASEX_JVM, respectively.</li>
+					<li>Ant supports running tests for XQuery using BaseX. You must install BaseX,
+						set the xspec.basex.classpath Ant property to the location of BaseX.jar, and
+						assign the value basex to the xspec.xquery.processor Ant property.
+						Optionally, you can specify BaseX command-line options or system properties
+						using the Ant properties basex.custom.options or basex.jvm,
+						respectively.</li>
+					<li>SchXslt2 1.11.4 replaces 1.11.2, for testing Schematron schemas having an
+						XSLT-based queryBinding.</li>
+					<li>Tested with Saxon 12.10 and 13.1.</li>
+					<li>Tested with BaseX 12.4 and 13.1.</li>
+					<li>Tested with XML Calabash 3.1.2.</li>
+					<li>Tested with Oxygen 29.0.</li>
+					<li>Support for testing XProc with MorganaXProc-IIIee is tested with v1.9.3.</li>
+				</ul>
+			</div>
+			<div>
 				<h3>v4.1.2</h3>
 				<ul>
 					<li>Official release of v4.1. For features, see v4.1.1 listing below.</li>
@@ -100,19 +125,6 @@
 					<li>Ant and the "Run XSpec Test" transformation scenario support running tests for Schematron schemas using XQS as the Schematron implementation. You must install BaseX and use the xspec.basex.classpath property (Parameters tab in Edit Ant Scenario dialog) to indicate the location of BaseX.jar.</li>
 					<li>Tested with XML Calabash 3.0.40.</li>
 					<li>Tested with BaseX 12.2.</li>
-				</ul>
-			</div>
-			<div>
-				<h3>v3.4.1</h3>
-				<ul>
-					<li>Requires Java 17 or later. XSpec is tested with Java 17 and 21.</li>
-					<li>xspec.bat and xspec.sh scripts support running tests for Schematron schemas using XQS as the Schematron implementation. Before running the script, you must install BaseX and set an environment variable named BASEX_JAR to the location of BaseX.jar. </li>
-					<li>The built-in XQuery-based Schematron implementation, XQS, is now v1.1.5.</li>
-					<li>The XProc-based Oxygen transformation scenarios for running XSpec tests for XSLT and XQuery now use XProc 3 instead of XProc 1.</li>
-					<li>Tested with Oxygen 28.0. This add-on requires Oxygen 28.0 or later, due to the XProc 3 scenarios.</li>
-					<li>After x:context or x:call, the x:variable and x:like elements can appear in any order and can be mixed.</li>
-					<li>Tested with BaseX 12.1.</li>
-					<li>Tested with Saxon 12.9 and 11.7. XSpec no longer supports Saxon 10.</li>
 				</ul>
 			</div>
 		</div>
